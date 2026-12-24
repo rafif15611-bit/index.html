@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Progres Belajar — DESACODE</title>
+  <meta name="description" content="Dasbor Progres Belajar DESACODE: lihat persentase kurikulum yang selesai, progres tiap jalur, skor kuis terbaik, langkah proyek, dan aktivitas terbaru. Tersimpan otomatis di perangkatmu.">
+  <meta name="author" content="DESACODE">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#101827">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="DESACODE">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:title" content="Progres Belajar — DESACODE">
+  <meta property="og:description" content="Dasbor Progres Belajar DESACODE: lihat persentase kurikulum yang selesai, progres tiap jalur, skor kuis terbaik, langkah proyek, dan aktivitas terbaru. Tersimpan otomatis di perangkatmu.">
+  <meta property="og:image" content="../assets/images/og-cover.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Progres Belajar — DESACODE">
+  <meta name="twitter:description" content="Dasbor Progres Belajar DESACODE: lihat persentase kurikulum yang selesai, progres tiap jalur, skor kuis terbaik, langkah proyek, dan aktivitas terbaru. Tersimpan otomatis di perangkatmu.">
+  <meta name="twitter:image" content="../assets/images/og-cover.svg">
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg">
+  <link rel="preload" href="../assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/jetbrains-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <script src="../js/theme.js"></script>
+  <script src="../js/intro.js"></script>
+</head>
+<body data-base="../" data-page="progress">
+  <a class="skip-link" href="#main">Lewati ke konten utama</a>
+  <noscript><p class="noscript-note">Aktifkan JavaScript untuk pengalaman terbaik: materi interaktif, playground, kuis, dan progres belajar membutuhkan JavaScript.</p></noscript>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html" aria-label="DESACODE — Beranda">
+      <img class="brand__mark" src="../assets/images/logo-mark.svg" alt="" width="38" height="38">
+      <span class="brand__text">DESA<span>CODE</span></span>
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="Navigasi utama">
+      <ul class="nav-list">
+          <li><a class="nav-link" href="../index.html" data-nav="home">Beranda<svg class="icon nav-arrow" aria-hidden="true"><use href="#i-chevron-right"></use></svg></a></li>
+          <li><a class="nav-link" href="../pages/courses.html" data-nav="courses">Jelajahi<svg class="icon nav-arrow" aria-hidden="true"><use href="#i-chevron-right"></use></svg></a></li>
+          <li><a class="nav-link" href="../pages/learning-path.html" data-nav="learning-path">Learning Path<svg class="icon nav-arrow" aria-hidden="true"><use href="#i-chevron-right"></use></svg></a></li>
+          <li><a class="nav-link" href="../pages/playground.html" data-nav="playground">Playground<svg class="icon nav-arrow" aria-hidden="true"><use href="#i-chevron-right"></use></svg></a></li>
+          <li><a class="nav-link" href="../pages/projects.html" data-nav="projects">Project Lab<svg class="icon nav-arrow" aria-hidden="true"><use href="#i-chevron-right"></use></svg></a></li>
+          <li><a class="nav-link" href="../pages/quiz.html" data-nav="quiz">Quiz<svg class="icon nav-arrow" aria-hidden="true"><use href="#i-chevron-right"></use></svg></a></li>
+          <li><a class="nav-link" href="../pages/news.html" data-nav="news">Tech News<svg class="icon nav-arrow" aria-hidden="true"><use href="#i-chevron-right"></use></svg></a></li>
+          <li><a class="nav-link" href="../pages/community.html" data-nav="community">Community<svg class="icon nav-arrow" aria-hidden="true"><use href="#i-chevron-right"></use></svg></a></li>
+          <li><a class="nav-link" href="../pages/documentation.html" data-nav="documentation">Dokumentasi<svg class="icon nav-arrow" aria-hidden="true"><use href="#i-chevron-right"></use></svg></a></li>
+          <li><a class="nav-link" href="../pages/about.html" data-nav="about">Tentang<svg class="icon nav-arrow" aria-hidden="true"><use href="#i-chevron-right"></use></svg></a></li>
+      </ul>
+      <div class="nav-drawer-foot">
+        <a class="btn btn-primary btn-block" href="../pages/progress.html"><svg class="icon" aria-hidden="true"><use href="#i-bar-chart"></use></svg> Progres Belajar</a>
+        <p><strong>Belajar Lokal, Berkembang Global.</strong><br>Gratis, open-source, dan berbahasa Indonesia.</p>
+      </div>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn theme-toggle" type="button" aria-label="Aktifkan mode terang" title="Ganti tema" aria-pressed="false">
+        <svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun"></use></svg>
+        <svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon"></use></svg>
+      </button>
+      <button class="icon-btn nav-toggle" type="button" aria-controls="mainNav" aria-expanded="false" aria-label="Buka menu navigasi">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="nav-overlay" id="navOverlay" aria-hidden="true"></div>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Beranda</a><span class="breadcrumb__sep" aria-hidden="true">/</span><span aria-current="page">Progres Belajar</span></nav>
+        <h1>Progres <span class="text-gradient">Belajar</span></h1>
+        <p class="lead">Lihat seberapa jauh kamu melangkah: modul yang sudah selesai, skor kuis terbaik, langkah proyek yang tuntas, dan rekomendasi materi berikutnya. Semua tercatat hanya di peramban ini.</p>
+        <div class="page-hero__meta">
+          <span class="hero-chip"><svg class="icon" aria-hidden="true"><use href="#i-bar-chart"></use></svg> Ringkasan total belajar</span><span class="hero-chip"><svg class="icon" aria-hidden="true"><use href="#i-clock"></use></svg> Tersimpan otomatis di perangkatmu</span><span class="hero-chip"><svg class="icon" aria-hidden="true"><use href="#i-shield"></use></svg> Tanpa akun &middot; tanpa server</span>
+        </div>
+        
+      </div>
+    </section>
+    <section class="section section--tight">
+      <div class="container">
+        <div id="progressShell">
+          <div class="dashboard-top">
+            <div class="overall-card card">
+              <div class="overall-ring" id="overallRing" role="img" aria-label="Progres belajar total 0 persen">
+                <div class="overall-ring__inner">
+                  <strong id="overallPercent">0%</strong>
+                  <span>Total</span>
+                </div>
+              </div>
+              <h2 id="overallLabel">Mulai perjalananmu</h2>
+              <p id="overallSub">Belum ada modul yang ditandai selesai. Pilih satu modul untuk memulai.</p>
+            </div>
+            <div class="stats-grid">
+            <div class="stat-card card">
+              <div class="stat-card__top">
+                <span class="stat-card__label">Modul selesai</span>
+                <span class="icon-tile icon-tile--sm" style="--accent:#60A5FA"><svg class="icon" aria-hidden="true"><use href="#i-book-open"></use></svg></span>
+              </div>
+              <span class="stat-card__value" data-stat="lessons">0</span>
+              <span class="stat-card__sub" data-stat-sub="lessons">dari 28 modul</span>
+            </div>
+            <div class="stat-card card">
+              <div class="stat-card__top">
+                <span class="stat-card__label">Set kuis dikerjakan</span>
+                <span class="icon-tile icon-tile--sm" style="--accent:#A78BFA"><svg class="icon" aria-hidden="true"><use href="#i-circle-help"></use></svg></span>
+              </div>
+              <span class="stat-card__value" data-stat="quiz">0</span>
+              <span class="stat-card__sub" data-stat-sub="quiz">dari 3 set kuis tersedia</span>
+            </div>
+            <div class="stat-card card">
+              <div class="stat-card__top">
+                <span class="stat-card__label">Proyek tuntas</span>
+                <span class="icon-tile icon-tile--sm" style="--accent:#34D399"><svg class="icon" aria-hidden="true"><use href="#i-folder"></use></svg></span>
+              </div>
+              <span class="stat-card__value" data-stat="projects">0</span>
+              <span class="stat-card__sub" data-stat-sub="projects">dari 7 proyek &middot; 35 langkah</span>
+            </div>
+            <div class="stat-card card">
+              <div class="stat-card__top">
+                <span class="stat-card__label">Aktivitas tercatat</span>
+                <span class="icon-tile icon-tile--sm" style="--accent:#FBBF24"><svg class="icon" aria-hidden="true"><use href="#i-zap"></use></svg></span>
+              </div>
+              <span class="stat-card__value" data-stat="activity">0</span>
+              <span class="stat-card__sub" data-stat-sub="activity">belum ada aktivitas tercatat</span>
+            </div>
+            </div>
+          </div>
+          <div class="dashboard-grid">
+            <div class="dash-card card">
+              <h2><svg class="icon" aria-hidden="true"><use href="#i-layers"></use></svg> Progres per jalur <a class="badge badge--brand" href="../pages/learning-path.html">Lihat peta <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a></h2>
+              <div class="path-progress-list" id="pathProgressList">
+                <div class="loading-row">Menghitung progres jalur&hellip;</div>
+              </div>
+            </div>
+            <div class="dash-card card">
+              <h2><svg class="icon" aria-hidden="true"><use href="#i-zap"></use></svg> Aktivitas terbaru</h2>
+              <div class="activity-list" id="activityList">
+                <div class="loading-row">Memuat aktivitas&hellip;</div>
+              </div>
+            </div>
+            <div class="dash-card card">
+              <h2><svg class="icon" aria-hidden="true"><use href="#i-rocket"></use></svg> Langkah berikutnya</h2>
+              <div class="next-lesson-card card" id="nextLessonCard">
+                <div class="loading-row">Menyiapkan rekomendasi&hellip;</div>
+              </div>
+            </div>
+            <div class="dash-card card">
+              <h2><svg class="icon" aria-hidden="true"><use href="#i-trophy"></use></svg> Skor kuis <span class="badge badge--brand">Skor terbaik</span></h2>
+              <div class="quiz-summary-list" id="quizSummaryList">
+                <div class="loading-row">Memuat skor kuis&hellip;</div>
+              </div>
+              <p class="fine-print mt-16">Skor terbaik tersimpan setiap kali kamu menyelesaikan satu set kuis. Ulangi kuis kapan saja untuk memperbarui hasilnya.</p>
+            </div>
+          </div>
+          <div class="card mt-24 flex flex-wrap items-center justify-between gap-12" style="padding:16px 20px">
+            <span class="fine-print" id="progressUpdated">Belum ada aktivitas tersimpan</span>
+            <button class="btn btn-sm btn-outline" type="button" id="resetProgressBtn"><svg class="icon" aria-hidden="true"><use href="#i-rotate-ccw"></use></svg> Reset progres</button>
+          </div>
+        </div>
+        <div class="explore-footnote">
+          <svg class="icon" aria-hidden="true"><use href="#i-info"></use></svg>
+          <span>Progres disimpan di <code>localStorage</code> peramban ini dengan kunci <code>desacode-progress-v1</code>. Menghapus data situs atau berganti perangkat akan memulai catatan baru. Ingin mulai dari awal? Gunakan tombol <strong>Reset progres</strong> di atas.</span>
+        </div>
+      </div>
+    </section>
+    <section class="section section--tight">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <span class="cta-banner__eyebrow"><svg class="icon" aria-hidden="true"><use href="#i-sparkles"></use></svg> Jaga ritme belajar</span>
+          <h2>Progres kecil yang konsisten mengalahkan semangat sesaat</h2>
+          <p>Satu modul, satu kuis, atau satu langkah proyek setiap hari akan terlihat hasilnya dalam beberapa pekan. Pilih langkah berikutnya dan lanjutkan.</p>
+          <div class="cta-banner__actions">
+            <a class="btn btn-white btn-lg" href="../pages/courses.html"><svg class="icon" aria-hidden="true"><use href="#i-book-open"></use></svg> Jelajahi Materi</a>
+            <a class="btn btn-ghost-light btn-lg" href="../pages/learning-path.html"><svg class="icon" aria-hidden="true"><use href="#i-map"></use></svg> Buka Learning Path</a>
+          </div>
+          <p class="cta-banner__note">Semua modul, kuis, dan proyek gratis diakses tanpa akun.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="../index.html" aria-label="DESACODE — Beranda">
+          <img class="brand__mark" src="../assets/images/logo-mark.svg" alt="" width="38" height="38">
+          <span class="brand__text">DESA<span>CODE</span></span>
+        </a>
+        <p class="footer-brand__desc">Platform belajar coding dan teknologi berbahasa Indonesia yang gratis, open-source, dan berbasis praktik. Belajar lokal, siap berkembang global.</p>
+        <span class="footer-motto">Learn. Build. Innovate.</span>
+        <div class="footer-social">
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg></a>
+          <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter / X"><svg class="icon" aria-hidden="true"><use href="#i-twitter"></use></svg></a>
+          <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"></use></svg></a>
+          <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg class="icon" aria-hidden="true"><use href="#i-youtube"></use></svg></a>
+        </div>
+      </div>
+        <div class="footer-col">
+          <h3 class="footer-col__title">Belajar</h3>
+          <ul class="footer-links">
+            <li><a href="../pages/courses.html">Jelajahi Materi</a></li>
+            <li><a href="../pages/learning-path.html">Learning Path</a></li>
+            <li><a href="../pages/playground.html">Code Playground <span class="badge badge--brand">Baru</span></a></li>
+            <li><a href="../pages/projects.html">Project Lab</a></li>
+            <li><a href="../pages/quiz.html">Quiz Interaktif</a></li>
+            <li><a href="../pages/progress.html">Progres Belajar</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3 class="footer-col__title">Komunitas</h3>
+          <ul class="footer-links">
+            <li><a href="../pages/news.html">Tech News</a></li>
+            <li><a href="../pages/community.html">Forum Komunitas</a></li>
+            <li><a href="../pages/documentation.html">Dokumentasi</a></li>
+            <li><a href="../pages/about.html">Tentang DESACODE</a></li>
+            <li><a href="../pages/documentation.html#kontribusi">Panduan Kontribusi</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3 class="footer-col__title">Sumber Daya</h3>
+          <ul class="footer-links">
+            <li><a href="../pages/documentation.html#memulai">Mulai dari Sini</a></li>
+            <li><a href="../pages/documentation.html#struktur">Struktur Proyek</a></li>
+            <li><a href="../pages/documentation.html#backend">Referensi API</a></li>
+            <li><a href="../pages/documentation.html#faq">FAQ</a></li>
+            <li><a href="../pages/documentation.html#kontribusi">Lisensi MIT</a></li>
+          </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span data-year>2026</span> DESACODE. Dibuat untuk pembelajar Indonesia.</span>
+      <div class="footer-bottom__links">
+        <a href="../pages/documentation.html#kontribusi">Lisensi MIT</a>
+        <span class="dot">&bull;</span>
+        <a href="../pages/documentation.html#faq">FAQ</a>
+        <span class="dot">&bull;</span>
+        <a href="../pages/community.html">Komunitas</a>
+        <span class="dot">&bull;</span>
+        <a href="../pages/progress.html">Progres Saya</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+  <button class="to-top" type="button" aria-label="Kembali ke atas"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up"></use></svg></button>
+  <script src="../js/icons.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/navigation.js"></script>
+  <script src="../js/progress-store.js"></script>
+  <script src="../js/courses-data.js"></script>
+  <script src="../js/progress.js"></script>
+</body>
+</html>
