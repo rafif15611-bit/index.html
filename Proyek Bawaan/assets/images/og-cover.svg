@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="DESACODE — Belajar Lokal, Berkembang Global.">
+  <defs>
+    <linearGradient id="ogBg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#070D19"/>
+      <stop offset="0.6" stop-color="#0B1426"/>
+      <stop offset="1" stop-color="#101F3F"/>
+    </linearGradient>
+    <radialGradient id="ogGlow" cx="0.78" cy="0.2" r="0.65">
+      <stop offset="0" stop-color="#2563EB" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ogMark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3B82F6"/>
+      <stop offset="0.55" stop-color="#1D4ED8"/>
+      <stop offset="1" stop-color="#1E3A8A"/>
+    </linearGradient>
+    <linearGradient id="ogText" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#60A5FA"/>
+      <stop offset="1" stop-color="#C4B5FD"/>
+    </linearGradient>
+    <pattern id="ogGrid" width="56" height="56" patternUnits="userSpaceOnUse">
+      <path d="M56 0H0V56" fill="none" stroke="#94A3B8" stroke-opacity="0.1" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#ogBg)"/>
+  <rect width="1200" height="630" fill="url(#ogGrid)"/>
+  <rect width="1200" height="630" fill="url(#ogGlow)"/>
+  <g transform="translate(84 78)">
+    <rect width="76" height="76" rx="22" fill="url(#ogMark)"/>
+    <path d="M29 25 15 38l14 13M47 25l14 13-14 13" fill="none" stroke="#F8FAFC" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M43.5 19.5 32.5 56.5" fill="none" stroke="#BAE6FD" stroke-width="6" stroke-linecap="round"/>
+    <text x="98" y="34" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="34" font-weight="800" fill="#F8FAFC" letter-spacing="-0.5">DESA<tspan fill="#60A5FA">CODE</tspan></text>
+    <text x="99" y="60" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="17" font-weight="600" fill="#94A3B8" letter-spacing="1.5">LEARN. BUILD. INNOVATE.</text>
+  </g>
+  <text x="84" y="280" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="74" font-weight="800" fill="#F8FAFC" letter-spacing="-2.5">Belajar coding dari nol.</text>
+  <text x="84" y="368" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="74" font-weight="800" fill="url(#ogText)" letter-spacing="-2.5">Bangun masa depan digital.</text>
+  <text x="84" y="438" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="26" font-weight="500" fill="#94A3B8">Platform belajar coding &amp; IT gratis, terstruktur, dan open-source untuk Indonesia.</text>
+  <g transform="translate(84 500)">
+    <rect width="252" height="54" rx="27" fill="#1D4ED8"/>
+    <text x="126" y="34" text-anchor="middle" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">Mulai Belajar Gratis</text>
+    <rect x="272" y="0" width="286" height="54" rx="27" fill="#101827" stroke="#334155" stroke-width="1.5"/>
+    <text x="415" y="34" text-anchor="middle" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="20" font-weight="600" fill="#CBD5E1">7 Jalur · 28 Modul · 100% Gratis</text>
+  </g>
+  <g transform="translate(880 430)" opacity="0.95">
+    <rect width="250" height="126" rx="20" fill="#0C1424" stroke="#60A5FA" stroke-opacity="0.3" stroke-width="1.5"/>
+    <circle cx="24" cy="24" r="5" fill="#FB7185"/><circle cx="42" cy="24" r="5" fill="#FBBF24"/><circle cx="60" cy="24" r="5" fill="#34D399"/>
+    <text x="24" y="62" font-family="JetBrains Mono, monospace" font-size="17" fill="#93C5FD">&lt;h1&gt;Halo, Dunia!&lt;/h1&gt;</text>
+    <text x="24" y="90" font-family="JetBrains Mono, monospace" font-size="17" fill="#86EFAC">const masaDepan = "kode";</text>
+  </g>
+  <rect x="0" y="612" width="1200" height="18" fill="#1D4ED8"/>
+</svg>
